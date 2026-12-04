@@ -11,7 +11,6 @@ I focus on **LLM inference**, **GPU kernel optimization**, and **reinforcement l
 | **Mooncake** | Merged | [Fix RailMonitor topology use-after-free](https://github.com/kvcache-ai/Mooncake/pull/3598) · [#3598](https://github.com/kvcache-ai/Mooncake/pull/3598) |
 | **vLLM** | Merged | [Align Gemma4 parser enable_thinking default with template](https://github.com/vllm-project/vllm/pull/52430) · [#52430](https://github.com/vllm-project/vllm/pull/52430) |
 | **Mooncake** | Merged | [Fix MoveEnd source refcnt leak on target gone](https://github.com/kvcache-ai/Mooncake/pull/3443) · [#3443](https://github.com/kvcache-ai/Mooncake/pull/3443) |
-| **VibeGEMM** | Merged | [Add H100 GEMM kernel submissions](https://github.com/VibeHPC/VibeGEMM/pull/65) · [#65](https://github.com/VibeHPC/VibeGEMM/pull/65) |
 | **NVIDIA-NeMo/RL** | Open | [Apply sampling temperature inside fused linear logprobs](https://github.com/NVIDIA-NeMo/RL/pull/5481) · [#5481](https://github.com/NVIDIA-NeMo/RL/pull/5481) |
 | **vLLM** | Open | [Handle non-contiguous sparse NCCL patches](https://github.com/vllm-project/vllm/pull/57131) · [#57131](https://github.com/vllm-project/vllm/pull/57131) |
 | **vLLM** | Open | [Derive trace replay max_tokens from trace length](https://github.com/vllm-project/vllm/pull/56730) · [#56730](https://github.com/vllm-project/vllm/pull/56730) |
