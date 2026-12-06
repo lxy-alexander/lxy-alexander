@@ -15,3 +15,6 @@ I focus on **LLM inference**, **GPU kernel optimization**, and **reinforcement l
 | **vLLM** | Open | [Handle non-contiguous sparse NCCL patches](https://github.com/vllm-project/vllm/pull/57131) · [#57131](https://github.com/vllm-project/vllm/pull/57131) |
 | **vLLM** | Open | [Derive trace replay max_tokens from trace length](https://github.com/vllm-project/vllm/pull/56730) · [#56730](https://github.com/vllm-project/vllm/pull/56730) |
 | **vLLM** | Open | [Cap Voxtral Realtime transcription at audio boundary](https://github.com/vllm-project/vllm/pull/54516) · [#54516](https://github.com/vllm-project/vllm/pull/54516) |
+| **vLLM** | Closed | [Account for draft slots in GPU warmup batch sizing](https://github.com/vllm-project/vllm/pull/65860) · [#65860](https://github.com/vllm-project/vllm/pull/65860) |
+| **vLLM** | Closed | [Fix output token state synchronization across PP ranks](https://github.com/vllm-project/vllm/pull/54270) · [#54270](https://github.com/vllm-project/vllm/pull/54270) |
+| **lxy-alexander/vllm** | Open | [Test pd pause sleep](https://github.com/lxy-alexander/vllm/pull/1) · [#1](https://github.com/lxy-alexander/vllm/pull/1) |
