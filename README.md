@@ -26,7 +26,6 @@ A few recent contributions across the projects I work with.
 | Mooncake | [Fix RailMonitor topology use-after-free](https://github.com/kvcache-ai/Mooncake/pull/3598) |
 | vLLM | [Align Gemma4 parser enable_thinking default with template](https://github.com/vllm-project/vllm/pull/52430) |
 | Mooncake | [Fix MoveEnd source refcnt leak on target gone](https://github.com/kvcache-ai/Mooncake/pull/3443) |
-| llm-d | [Fix guides typo](https://github.com/llm-d/llm-d/pull/2257) |
 | VibeGEMM | [Add H100 GEMM kernel submissions](https://github.com/VibeHPC/VibeGEMM/pull/65) |
 
 [Browse all my pull requests →](https://github.com/search?q=author%3Alxy-alexander&type=pullrequests&sort=created)
